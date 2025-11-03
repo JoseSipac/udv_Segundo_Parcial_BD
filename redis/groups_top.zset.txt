@@ -1,0 +1,6 @@
+
+# ZSET: Top 3 grupos más populares
+ZINCRBY connectu:groups:popularity 1 "grupo:bd2"
+ZINCRBY connectu:groups:popularity 1 "grupo:algoritmos"
+ZINCRBY connectu:groups:popularity 1 "grupo:ia"
+ZREVRANGE connectu:groups:popularity 0 2 WITHSCORES

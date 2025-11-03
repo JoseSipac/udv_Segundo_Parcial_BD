@@ -1,0 +1,7 @@
+
+# LIST: Últimos 5 cursos visitados por un estudiante (id=42)
+LPUSH connectu:user:42:recent:courses "BD-II"
+LPUSH connectu:user:42:recent:courses "IA"
+LPUSH connectu:user:42:recent:courses "Algoritmos"
+LTRIM connectu:user:42:recent:courses 0 4
+LRANGE connectu:user:42:recent:courses 0 4

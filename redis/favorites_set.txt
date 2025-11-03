@@ -1,0 +1,4 @@
+
+# SET: Grupos favoritos de un usuario
+SADD connectu:user:42:favoritos:grupos grupo:bd2 grupo:algoritmos
+SMEMBERS connectu:user:42:favoritos:grupos
